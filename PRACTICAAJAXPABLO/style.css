@@ -1,0 +1,21 @@
+/* El resumen de la película */
+.resumenPelicula {
+  background-color: #f0f0f0;    /* gris claro */
+  padding: 10px;
+  border-left: 4px solid #555555;
+  font-style: italic;
+  color: #222222;
+  margin-top: 8px;
+}
+
+/* Los comentarios del usuario */
+.comentarioUsuario {
+  background-color: #fff3cd;    /* amarillo clarito */
+  border: 2px dashed #ff9800;   /* borde naranja discontinuo */
+  color: #b35b00;
+  padding: 8px;
+  margin-top: 6px;
+  margin-left: 20px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
